@@ -35,7 +35,7 @@ const GAP = 0.5;
 // at angles.
 const SEGMENTS_X = 32; // the bend runs left-to-right across each card now,
                         // not top-to-bottom — matches the reference.
-const RING_COUNT = 18; // positions around the ring (images repeat). This is
+const RING_COUNT = 8; // positions around the ring (images repeat). This is
                         // the actual lever for how much of the frame's
                         // *width* the ring fills at a fixed CAMERA_DISTANCE:
                         // RADIUS (below) grows with it, and a card's max
