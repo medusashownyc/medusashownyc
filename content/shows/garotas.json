@@ -1,7 +1,7 @@
 {
   "en": {
     "name": "Garotas",
-    "order": 3,
+    "order": 1,
     "accent": "blue",
     "dark": false,
     "icon": "corona",
@@ -82,7 +82,7 @@
   },
   "es": {
     "name": "Garotas",
-    "order": 3,
+    "order": 1,
     "accent": "blue",
     "dark": false,
     "icon": "corona",
