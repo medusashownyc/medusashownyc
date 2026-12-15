@@ -321,10 +321,6 @@ if (outer && stage && tunnel && IMAGES.length && !prefersReduced) {
   // so which of the 62+ photos is showing keeps changing over time instead
   // of the initial 24 being the only ones anyone ever sees.
   const shuffledImages = [...IMAGES];
-  for (let i = shuffledImages.length - 1; i > 0; i--) {
-    const j = Math.floor(rand() * (i + 1));
-    [shuffledImages[i], shuffledImages[j]] = [shuffledImages[j], shuffledImages[i]];
-  }
   let nextImageIndex = 0;
   function drawNextImage() {
     const image = shuffledImages[nextImageIndex % shuffledImages.length];
