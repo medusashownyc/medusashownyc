@@ -1,7 +1,7 @@
 {
   "en": {
     "name": "Romantic Experience",
-    "order": 8,
+    "order": 2.5,
     "accent": "gold",
     "dark": false,
     "icon": "corazon",
@@ -79,7 +79,7 @@
   },
   "es": {
     "name": "Experiencia Romántica",
-    "order": 8,
+    "order": 2.5,
     "accent": "gold",
     "dark": false,
     "icon": "corazon",
